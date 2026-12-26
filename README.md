@@ -12,7 +12,11 @@
 - **Production-Ready PWA & Cloud Stack**: Safe service worker (`public/sw.js`), **PBKDF2-SHA256** server-side auth (`backend/auth.py`), dual **SQLite / Supabase PostgreSQL** support (`backend/database.py`), plus **Vercel** (`vercel.json`) and **Render** (`render.yaml`) deployment configs.
 
 ---
+## 📸 Application Preview
 
+![Chingu.AI Dashboard](chingu-dashboard.png)
+
+🌐 **Live Demo:** https://chingu-ai.vercel.app
 ## Run Locally
 
 ```powershell
