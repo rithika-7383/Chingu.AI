@@ -1,0 +1,22 @@
+{
+  "name": "chingu-ai-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "^1.96.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-markdown": "latest",
+    "three": "^0.188.0",
+    "vite": "^8.4.6"
+  }
+}

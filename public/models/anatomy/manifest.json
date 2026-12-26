@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "attribution": "Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0); female organs: Human Reference Atlas 3D Reference Organs, HuBMAP (CC BY 4.0); female body: MakeHuman (CC0). Modified by open-anatomy-3d (CC BY 4.0).",
+  "license": "CC BY 4.0",
+  "maleBodyUrl": "/models/anatomy/anatomy-male.glb",
+  "femaleBodyUrl": "/models/anatomy/anatomy-female.glb",
+  "catalogUrl": "/models/anatomy/catalog.json"
+}

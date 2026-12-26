@@ -1,0 +1,18 @@
+{
+  "name": "Chingu.AI — Personal Healthcare Companion",
+  "short_name": "Chingu.AI",
+  "description": "Chingu.AI: Interactive 3D human anatomy with direct organ labels, plain-language medical reports, easy medicine organizer, hydration & relief tracker, and emergency assistance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#087e78",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
